@@ -1,0 +1,102 @@
+/* Basic Reset */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: BLACK;
+}
+
+/* Main Container */
+.cv-container {
+    width: 900px;
+    margin: 0 auto;
+    /* background-color: yellow; */
+    display: flex; /* Flexbox add kora hoyeche jate duto column shoman height pay */
+}
+
+/* Left Column */
+.left-panel {
+    width: 40%;
+    background-color: #1a1b35; /* Dark blue */
+    color: white;
+    padding: 30px 20px;
+    box-sizing: border-box; /* Includes padding in the width */
+}
+
+/* Right Column */
+.right-panel {
+    width: 60%;
+    background-color: #e4e6e6; /* Light gray */
+    color: black;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Profile Picture styling */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #b3b3b3;
+    border-radius: 50%; /* Makes image circular */
+    margin-bottom: 15px;
+}
+
+/* Text Styling in Left Panel */
+.left-panel h2 {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 22px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #6699ff;
+    margin-top: 0;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.left-panel h3 {
+    color: white;
+    font-size: 18px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.left-panel p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 5px 0;
+}
+
+.left-panel ul {
+    padding-left: 20px;
+}
+
+.left-panel li {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Text Styling in Right Panel */
+.right-panel h3 {
+    color: black;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.right-panel p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.right-panel ul {
+    padding-left: 20px;
+}
+
+.right-panel li {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
